@@ -75,7 +75,7 @@ Chaque ville est caractérisée par son nom, par le fait qu’elle possède ou n
  Chaque route a un type (elle peut être départementale, nationale, autoroute, chemin de campagne…) et un nom (N7, A6..).
  Elle est décomposée en tronçons qui relient deux villes : sur chaque tronçon, une route à une vitesse maximale autorisée, on peut savoir si des radars y sont présents. Un tronçon possède également une taille, exprimée en kilomètres et possède ou non des attraits touristiques. 
 
-
+![Carte](https://zupimages.net/up/19/12/f7ek.png)
 
 # Simulation 
 
