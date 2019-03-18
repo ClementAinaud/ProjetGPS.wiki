@@ -123,6 +123,6 @@ Réactivité du système : Des opérations de calcul devront être faite rapidem
 
 Le projet sera réalisé selon le modèle en V avec documentation de toutes les étapes.
 
-
+![Graphique](https://zupimages.net/up/19/12/jvfr.png)
 
 
