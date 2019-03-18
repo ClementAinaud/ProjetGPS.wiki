@@ -74,8 +74,8 @@ Le réseau routier est formé d’un ensemble de villes et de routes qui les rel
 Chaque ville est caractérisée par son nom, par le fait qu’elle possède ou non des atouts touristiques et par sa taille (grande, moyenne, petite).
  Chaque route a un type (elle peut être départementale, nationale, autoroute, chemin de campagne…) et un nom (N7, A6..).
  Elle est décomposée en tronçons qui relient deux villes : sur chaque tronçon, une route à une vitesse maximale autorisée, on peut savoir si des radars y sont présents. Un tronçon possède également une taille, exprimée en kilomètres et possède ou non des attraits touristiques. 
+![Carte](https://zupimages.net/up/19/12/jhpf.png)
 
-![Carte](https://zupimages.net/up/19/12/f7ek.png)
 
 # Simulation 
 
@@ -91,7 +91,7 @@ Ce nouvel itinéraire doit respecter les préférences de l’utilisateur. Si ce
 
 La simulation s’arrête lorsque la ville destination est atteinte.
 
- 
+![Carte](https://zupimages.net/up/19/12/f7ek.png) 
    
 # Contraintes:
 
