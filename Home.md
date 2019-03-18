@@ -58,16 +58,16 @@
 
 
 
-Contexte du projet
+# Contexte du projet
 
 Ce projet est à réaliser dans le cadre de l’UE de Génie Logiciel Avancé du S6 de la troisième année de licence en informatique.
 
-Description du projet
+## Description du projet
 
 L’objectif de ce projet est de réaliser un prototype capable de guider le conducteur d’un véhicule qui souhaite se rendre d’une ville à une autre et qui peut exprimer des préférences sur le trajet à suivre (le plus court chemin, le plus rapide…). On souhaite guider l’utilisateur durant son trajet, en le conseillant s’il se trompe de chemin. Le système n’est pas équipé d’une antenne GPS, c’est donc l’utilisateur qui indiquera le lieu où il se trouve. 
 Le système doit également pouvoir générer un historique de navigation ainsi que des itinéraires favoris pour faciliter l’utilisation de l’interface.
 
-Description du réseau routier 
+## Description du réseau routier 
 
 Le réseau routier est formé d’un ensemble de villes et de routes qui les relie.
 
@@ -77,7 +77,7 @@ Chaque ville est caractérisée par son nom, par le fait qu’elle possède ou n
 
 
 
-Simulation 
+# Simulation 
 
 Une fois que le conducteur a fait sa demande d’itinéraire, le système lui renvoie le premier trajet possible. 
 Ensuite, le système indique au conducteur la prochaine étape du trajet puis il le questionne pour savoir si cette étape a été atteinte. Deux cas de figure peuvent alors se produire :
@@ -93,7 +93,7 @@ La simulation s’arrête lorsque la ville destination est atteinte.
 
  
    
-Contraintes:
+# Contraintes:
 
 Lorsque le conducteur fait une demande d’itinéraire, il doit obligatoirement indiquer une ville de départ et une ville d’arrivée. Il peut, en outre, exprimer un certain nombre de contraintes fonctionnelles :
 
@@ -119,7 +119,7 @@ Réactivité du système : Des opérations de calcul devront être faite rapidem
 
 
 
-Démarches de réalisation 
+# Démarches de réalisation 
 
 Le projet sera réalisé selon le modèle en V avec documentation de toutes les étapes.
 
